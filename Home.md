@@ -1,6 +1,3 @@
-cd lecture0/
-ls
-touch hello.html
 <doctype!html>
 <html>
 <head>
