@@ -1,6 +1,6 @@
 cd lecture0/
 ls
-touch hellp.html
+touch hello.html
 <doctype!html>
 <html>
 <head>
@@ -9,7 +9,9 @@ touch hellp.html
 <body>
 hello world!
 </body>
-</html>
+</html>ls
+git add hello.html
+
 
 
 
